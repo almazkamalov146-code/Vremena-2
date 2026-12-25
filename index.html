@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Времена">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>День 1. Present Simple</title>
+<meta name="claude:search" content="Урок английского на русском о двенадцати временах: Simple, Continuous, Perfect и Perfect Continuous: примеры с переводом и транскрипцией, таблица времён и 60 неправильных глаголов. Одна страница для чтения с телефона.">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f3f6fb;--card:#fff;--ink:#17223b;--mute:#5b6780;--acc:#2452c7;--mark:#ffe27a;--line:#d5ddec}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#10192e;--card:#19243d;--ink:#eaf0fc;--mute:#a7b3cc;--acc:#8fb0ff;--mark:#6d5a10;--line:#2d3b5c}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#10192e;--card:#19243d;--ink:#eaf0fc;--mute:#a7b3cc;--acc:#8fb0ff;--mark:#6d5a10;--line:#2d3b5c}
+*{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 -apple-system,system-ui,sans-serif}
+main{max-width:34rem;margin:auto;padding:24px 16px 48px}
+h1{font-size:2.1rem;line-height:1.15;margin:0 0 8px}
+h2{font-size:1.5rem;margin:40px 0 8px;color:var(--acc)}
+a{color:var(--acc)}
+.g label{display:inline-block;margin:0 12px 10px 0}
+input[type=text]{width:100%;font:inherit;padding:10px;margin:10px 0;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+button{font:inherit;padding:10px 16px;border:1px solid var(--acc);border-radius:8px;background:var(--card);color:var(--acc)}
+h3{font-size:1.1rem;margin:24px 0 8px}
+.ex{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:8px 0}
+.ex b{display:block;font-size:1.1rem}
+.ex span+b{margin-top:8px}
+.ex span{display:block;color:var(--mute);font-size:.95rem}
+mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 2px}
+.tb{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:var(--card);font-size:.92rem}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+td span{display:block;color:var(--mute)}
+</style>
+</head>
+<body>
+<main>
+<h1>Все времена</h1>
+<p><a href="#bot">Бот</a> · <a href="#ear">На слух</a> · <a href="#continuous">Continuous</a> · <a href="#perfect">Perfect</a> · <a href="#pc">Perfect Continuous</a> · <a href="#verbs">Глаголы</a></p>
+<div id="bot" class="ex"><h2 style="margin-top:0">Бот: переведи</h2>
+<div class="g"><label><input type="checkbox" class="grp" value="0" checked> Simple</label><label><input type="checkbox" class="grp" value="1" checked> Continuous</label><label><input type="checkbox" class="grp" value="2"> Perfect</label><label><input type="checkbox" class="grp" value="3"> Perfect Continuous</label></div>
+<b id="ru"></b><input id="ans" type="text" placeholder="Ответ по-английски" autocapitalize="sentences" autocomplete="off" autocorrect="off" spellcheck="false">
+<button id="chk">Проверить</button> <button id="nxt">Дальше</button>
+<p id="res" aria-live="polite"></p><span id="score"></span></div>
+<div id="ear" class="ex"><h2 style="margin-top:0">Бот: на слух</h2>
+<p>Послушай фразу и выбери время. Группы включаются переключателями в боте выше.</p>
+<p id="vname"></p>
+<button id="say">Слушать</button> <button id="slow">Медленно</button> <button id="nx2">Новая фраза</button>
+<div id="opts"></div><p id="res2" aria-live="polite"></p><span id="score2"></span></div>
+<h2>Present Simple</h2>
+<p>То, что повторяется или всегда так. Не то, что происходит прямо сейчас.</p>
+
+<h3>Когда использовать</h3>
+<p>Привычки и режим дня:</p>
+<div class="ex"><b>I walk my dog every morning.</b><span>Я гуляю с собакой каждое утро.</span><span>[ай уо́к май дог э́ври мо́рнинг]</span><b>− I don’t walk my dog every morning.</b><span>Я не гуляю с собакой каждое утро. [ай доунт уо́к май дог э́ври мо́рнинг]</span><b>? Do you walk your dog every morning?</b><span>Ты гуляешь с собакой каждое утро? [ду ю уо́к ёр дог э́ври мо́рнинг]</span></div>
+<p>Факты, которые всегда верны:</p>
+<div class="ex"><b>Water boils at one hundred degrees.</b><span>Вода кипит при ста градусах.</span><span>[уо́тэр бойлз эт уан ха́ндрэд дигри́з]</span><b>− Water doesn’t boil at fifty degrees.</b><span>Вода не кипит при пятидесяти градусах. [уо́тэр да́зэнт бойл эт фи́фти дигри́з]</span><b>? Does water boil at one hundred degrees?</b><span>Вода кипит при ста градусах? [даз уо́тэр бойл эт уан ха́ндрэд дигри́з]</span></div>
+<p>Расписания:</p>
+<div class="ex"><b>The train leaves at eight.</b><span>Поезд отправляется в восемь.</span><span>[зэ трэйн ли́вз эт эйт]</span><b>− The train doesn’t leave at nine.</b><span>Поезд не отправляется в девять. [зэ трэйн да́зэнт ли́в эт найн]</span><b>? Does the train leave at eight?</b><span>Поезд отправляется в восемь? [даз зэ трэйн ли́в эт эйт]</span></div>
+
+<h3>Как собрать</h3>
+<p>I, you, we, they берут обычный глагол. С he, she, it добавляется <mark>s</mark>.</p>
+<div class="ex"><b>I work. She work<mark>s</mark>.</b><span>Я работаю. Она работает.</span><span>[ай уё́рк. ши уё́ркс]</span></div>
+<p>В вопросе помогает do или does, и глагол остаётся без s.</p>
+<div class="ex"><b>Do<mark>es</mark> your brother walk his dog?</b><span>Твой брат гуляет со своей собакой?</span><span>[даз ёр бра́зэр уо́к хиз дог]</span></div>
+<p>В отрицании ставим don’t или doesn’t.</p>
+<div class="ex"><b>My brother does<mark>n’t</mark> walk his dog.</b><span>Мой брат не гуляет со своей собакой.</span><span>[май бра́зэр да́зэнт уо́к хиз дог]</span></div>
+
+<h3>Где легко ошибиться</h3>
+<p>Не <s>I walks</s>, а <b>I walk</b>.<br>Не <s>Does she works?</s>, а <b>Does she work?</b><br>Не <s>walk with dog</s>, а <b>walk the dog</b>.</p>
+
+<h2>Past Simple</h2>
+<p>Действие в прошлом, которое уже закончилось.</p>
+<h3>Когда использовать</h3>
+<div class="ex"><b>I walk<mark>ed</mark> my dog yesterday.</b><span>Я гулял с собакой вчера.</span><span>[ай уо́кт май дог е́стэдэй]</span><b>− I didn’t walk my dog yesterday.</b><span>Я не гулял с собакой вчера. [ай ди́дэнт уо́к май дог е́стэдэй]</span><b>? Did you walk your dog yesterday?</b><span>Ты гулял с собакой вчера? [дид ю уо́к ёр дог е́стэдэй]</span></div>
+<div class="ex"><b>I got up, had breakfast and went to work.</b><span>Я встал, позавтракал и поехал на работу.</span><span>[ай гот ап, хэд бре́кфэст энд уэнт ту уёрк]</span><b>− I didn’t go to work.</b><span>Я не поехал на работу. [ай ди́дэнт гоу ту уёрк]</span><b>? Did you go to work?</b><span>Ты поехал на работу? [дид ю гоу ту уёрк]</span></div>
+<h3>Как собрать</h3>
+<p>У правильных глаголов в конце <mark>ed</mark>: walk, walked. У неправильных своя вторая форма: go, went. В отрицании ставим <mark>didn’t</mark>, в вопросе <mark>did</mark> в начале, и глагол возвращается в начальную форму. Для всех лиц одинаково.</p>
+<h3>Где легко ошибиться</h3>
+<p>Не <s>Did you went?</s>, а <b>Did you go?</b><br>Не <s>She didn’t went</s>, а <b>She didn’t go</b>.<br>Не <s>I walk yesterday</s>, а <b>I walked yesterday</b>.</p>
+
+<h2>Future Simple</h2>
+<p>Решение на ходу, обещание или прогноз. Will и глагол в начальной форме.</p>
+<h3>Когда использовать</h3>
+<div class="ex"><b>I will call you tomorrow.</b><span>Я позвоню тебе завтра.</span><span>[ай уил кол ю тумо́роу]</span><b>− I won’t call you tomorrow.</b><span>Я не позвоню тебе завтра. [ай воунт кол ю тумо́роу]</span><b>? Will you call me tomorrow?</b><span>Ты позвонишь мне завтра? [уил ю кол ми тумо́роу]</span></div>
+<div class="ex"><b>It will rain tonight.</b><span>Сегодня вечером будет дождь.</span><span>[ит уил рэйн туна́йт]</span><b>− It won’t rain tonight.</b><span>Сегодня вечером дождя не будет. [ит воунт рэйн тунáйт]</span><b>? Will it rain tonight?</b><span>Сегодня вечером будет дождь? [уил ит рэйн тунáйт]</span></div>
+<h3>Как собрать</h3>
+<p><mark>Will</mark> и глагол в начальной форме, для всех лиц одинаково. В отрицании <mark>won’t</mark>, в вопросе will в начале. Если план уже есть, лучше be going to: I am going to walk the dog.</p>
+<h3>Где легко ошибиться</h3>
+<p>Не <s>She will walks</s>, а <b>She will walk</b>.<br>Не <s>I will to go</s>, а <b>I will go</b>.</p>
+
+<h2>Все три времени</h2>
+<div class="tb"><table><tr><th></th><th>walk</th><th>go</th></tr>
+<tr><th colspan="3">Present</th></tr>
+<tr><th>+</th><td>I walk</td><td>I go</td></tr>
+<tr><th>−</th><td>I don’t walk</td><td>I don’t go</td></tr>
+<tr><th>?</th><td>Do I walk?</td><td>Do I go?</td></tr>
+<tr><th colspan="3">Past</th></tr>
+<tr><th>+</th><td>I walked</td><td>I went</td></tr>
+<tr><th>−</th><td>I didn’t walk</td><td>I didn’t go</td></tr>
+<tr><th>?</th><td>Did I walk?</td><td>Did I go?</td></tr>
+<tr><th colspan="3">Future</th></tr>
+<tr><th>+</th><td>I will walk</td><td>I will go</td></tr>
+<tr><th>−</th><td>I won’t walk</td><td>I won’t go</td></tr>
+<tr><th>?</th><td>Will I walk?</td><td>Will I go?</td></tr>
+</table></div>
+<p>С he, she, it в Present: she walks, she doesn’t walk, does she walk?</p>
+
+<div id="continuous"></div>
+<h2>Present Continuous</h2>
+<p>Действие идёт прямо сейчас или в этот период.</p>
+<h3>Пример</h3>
+<div class="ex"><b>I am walking the dog now.</b><span>Я сейчас гуляю с собакой.</span><span>[ай эм уо́кин зэ дог нау]</span><b>− I am not walking the dog now.</b><span>Я сейчас не гуляю с собакой.</span><span>[ай эм нот уо́кин зэ дог нау]</span><b>? Are you walking the dog now?</b><span>Ты сейчас гуляешь с собакой?</span><span>[ар ю уо́кин зэ дог нау]</span></div>
+<h3>Как собрать</h3>
+<p>am, is, are и глагол с <mark>ing</mark>.</p>
+<h3>Где легко ошибиться</h3>
+<p>Не <s>I walking</s>, а <b>I am walking</b>.</p>
+<h2>Past Continuous</h2>
+<p>Процесс в определённый момент прошлого.</p>
+<h3>Пример</h3>
+<div class="ex"><b>I was walking at eight.</b><span>Я гулял в восемь.</span><span>[ай уоз уо́кин эт эйт]</span><b>− I wasn’t walking at eight.</b><span>Я не гулял в восемь.</span><span>[ай уо́знт уо́кин эт эйт]</span><b>? Were you walking at eight?</b><span>Ты гулял в восемь?</span><span>[уёр ю уо́кин эт эйт]</span></div>
+<h3>Как собрать</h3>
+<p>was, were и глагол с <mark>ing</mark>.</p>
+<h3>Где легко ошибиться</h3>
+<p>Фон это Continuous: <b>I was walking</b>. Короткое событие это Simple: <b>you called</b>.</p>
+<h2>Future Continuous</h2>
+<p>Процесс в определённый момент будущего.</p>
+<h3>Пример</h3>
+<div class="ex"><b>I will be walking at eight.</b><span>В восемь я буду гулять.</span><span>[ай уил би уо́кин эт эйт]</span><b>− I won’t be walking at eight.</b><span>В восемь я не буду гулять.</span><span>[ай воунт би уо́кин эт эйт]</span><b>? Will you be walking at eight?</b><span>Ты будешь гулять в восемь?</span><span>[уил ю би уо́кин эт эйт]</span></div>
+<h3>Как собрать</h3>
+<p><mark>will be</mark> и глагол с ing.</p>
+<h3>Где легко ошибиться</h3>
+<p>Не <s>I will walking</s>, а <b>I will be walking</b>.</p>
+<h2>Таблица Continuous</h2>
+<div class="tb"><table><tr><th></th><th>walk</th><th>go</th></tr>
+<tr><th colspan="3">Present</th></tr>
+<tr><th>+</th><td>I am walking</td><td>I am going</td></tr>
+<tr><th>−</th><td>I am not walking</td><td>I am not going</td></tr>
+<tr><th>?</th><td>Are you walking?</td><td>Are you going?</td></tr>
+<tr><th colspan="3">Past</th></tr>
+<tr><th>+</th><td>I was walking</td><td>I was going</td></tr>
+<tr><th>−</th><td>I wasn’t walking</td><td>I wasn’t going</td></tr>
+<tr><th>?</th><td>Were you walking?</td><td>Were you going?</td></tr>
+<tr><th colspan="3">Future</th></tr>
+<tr><th>+</th><td>I will be walking</td><td>I will be going</td></tr>
+<tr><th>−</th><td>I won’t be walking</td><td>I won’t be going</td></tr>
+<tr><th>?</th><td>Will you be walking?</td><td>Will you be going?</td></tr>
+</table></div>
+<div id="perfect"></div>
+<h2>Present Perfect</h2>
+<p>Действие сделано, и результат важен сейчас.</p>
+<h3>Пример</h3>
+<div class="ex"><b>I have lost my keys.</b><span>Я потерял ключи.</span><span>[ай хэв лост май киз]</span><b>− I haven’t lost my keys.</b><span>Я не терял ключи.</span><span>[ай хэ́внт лост май киз]</span><b>? Have you lost your keys?</b><span>Ты потерял ключи?</span><span>[хэв ю лост ёр киз]</span></div>
+<h3>Как собрать</h3>
+<p>have или has и <mark>третья форма</mark>.</p>
+<h3>Где легко ошибиться</h3>
+<p>Не <s>I have seen him yesterday</s>, а <b>I saw him yesterday</b>.</p>
+<h2>Past Perfect</h2>
+<p>Случилось раньше другого действия в прошлом.</p>
+<h3>Пример</h3>
+<div class="ex"><b>I had eaten before you called.</b><span>Я поел до того, как ты позвонил.</span><span>[ай хэд итн бифо́р ю колд]</span><b>− I hadn’t eaten before you called.</b><span>Я не успел поесть до твоего звонка.</span><span>[ай хэ́днт итн бифо́р ю колд]</span><b>? Had you eaten before I called?</b><span>Ты поел до того, как я позвонил?</span><span>[хэд ю итн бифо́р ай колд]</span></div>
+<h3>Как собрать</h3>
+<p>had и <mark>третья форма</mark>.</p>
+<h3>Где легко ошибиться</h3>
+<p>Если действие в прошлом одно, хватает Past Simple.</p>
+<h2>Future Perfect</h2>
+<p>Будет закончено к моменту в будущем.</p>
+<h3>Пример</h3>
+<div class="ex"><b>I will have finished by eight.</b><span>Я закончу к восьми.</span><span>[ай уил хэв фи́ништ бай эйт]</span><b>− I won’t have finished by eight.</b><span>Я не закончу к восьми.</span><span>[ай воунт хэв фи́ништ бай эйт]</span><b>? Will you have finished by eight?</b><span>Ты закончишь к восьми?</span><span>[уил ю хэв фи́ништ бай эйт]</span></div>
+<h3>Как собрать</h3>
+<p><mark>will have</mark> и третья форма.</p>
+<h3>Где легко ошибиться</h3>
+<p>Не <s>I will finished</s>, а <b>I will have finished</b>.</p>
+<h2>Таблица Perfect</h2>
+<div class="tb"><table><tr><th></th><th>walk</th><th>go</th></tr>
+<tr><th colspan="3">Present</th></tr>
+<tr><th>+</th><td>I have walked</td><td>I have gone</td></tr>
+<tr><th>−</th><td>I haven’t walked</td><td>I haven’t gone</td></tr>
+<tr><th>?</th><td>Have you walked?</td><td>Have you gone?</td></tr>
+<tr><th colspan="3">Past</th></tr>
+<tr><th>+</th><td>I had walked</td><td>I had gone</td></tr>
+<tr><th>−</th><td>I hadn’t walked</td><td>I hadn’t gone</td></tr>
+<tr><th>?</th><td>Had you walked?</td><td>Had you gone?</td></tr>
+<tr><th colspan="3">Future</th></tr>
+<tr><th>+</th><td>I will have walked</td><td>I will have gone</td></tr>
+<tr><th>−</th><td>I won’t have walked</td><td>I won’t have gone</td></tr>
+<tr><th>?</th><td>Will you have walked?</td><td>Will you have gone?</td></tr>
+</table></div>
+<div id="pc"></div>
+<h2>Present Perfect Continuous</h2>
+<p>Началось в прошлом и всё ещё идёт или только что шло.</p>
+<h3>Пример</h3>
+<div class="ex"><b>I have been waiting for an hour.</b><span>Я жду уже час.</span><span>[ай хэв бин уэ́йтин фор эн а́уэр]</span><b>− I haven’t been waiting long.</b><span>Я жду недолго.</span><span>[ай хэ́внт бин уэ́йтин лонг]</span><b>? Have you been waiting long?</b><span>Ты давно ждёшь?</span><span>[хэв ю бин уэ́йтин лонг]</span></div>
+<h3>Как собрать</h3>
+<p>have или has <mark>been</mark> и глагол с <mark>ing</mark>.</p>
+<h3>Где легко ошибиться</h3>
+<p>Не <s>I am waiting for an hour</s>, а <b>I have been waiting for an hour</b>.</p>
+<h2>Past Perfect Continuous</h2>
+<p>Длилось до другого момента в прошлом.</p>
+<h3>Пример</h3>
+<div class="ex"><b>I had been working for two hours before you came.</b><span>Я работал два часа до твоего прихода.</span><span>[ай хэд бин уё́ркин фор ту а́уэрз бифо́р ю кэйм]</span><b>− I hadn’t been working long.</b><span>Я работал недолго.</span><span>[ай хэ́днт бин уё́ркин лонг]</span><b>? Had you been working long?</b><span>Ты долго работал?</span><span>[хэд ю бин уё́ркин лонг]</span></div>
+<h3>Как собрать</h3>
+<p><mark>had been</mark> и глагол с ing.</p>
+<h3>Где легко ошибиться</h3>
+<p>Не забывай been: <b>I had been working</b>.</p>
+<h2>Future Perfect Continuous</h2>
+<p>Сколько будет длиться действие к моменту в будущем.</p>
+<h3>Пример</h3>
+<div class="ex"><b>By June I will have been working here for a year.</b><span>К июню будет год, как я тут работаю.</span><span>[бай джун ай уил хэв бин уё́ркин хир фор э йир]</span><b>− By June I won’t have been working here for a year.</b><span>К июню ещё не будет года, как я тут работаю.</span><span>[бай джун ай воунт хэв бин уё́ркин хир фор э йир]</span><b>? Will you have been working here for a year by June?</b><span>К июню будет год, как ты тут работаешь?</span><span>[уил ю хэв бин уё́ркин хир фор э йир бай джун]</span></div>
+<h3>Как собрать</h3>
+<p><mark>will have been</mark> и глагол с ing.</p>
+<h3>Где легко ошибиться</h3>
+<p>Время редкое. Нужен срок: by June.</p>
+<h2>Таблица Perfect Continuous</h2>
+<div class="tb"><table><tr><th></th><th>walk</th><th>go</th></tr>
+<tr><th colspan="3">Present</th></tr>
+<tr><th>+</th><td>I have been walking</td><td>I have been going</td></tr>
+<tr><th>−</th><td>I haven’t been walking</td><td>I haven’t been going</td></tr>
+<tr><th>?</th><td>Have you been walking?</td><td>Have you been going?</td></tr>
+<tr><th colspan="3">Past</th></tr>
+<tr><th>+</th><td>I had been walking</td><td>I had been going</td></tr>
+<tr><th>−</th><td>I hadn’t been walking</td><td>I hadn’t been going</td></tr>
+<tr><th>?</th><td>Had you been walking?</td><td>Had you been going?</td></tr>
+<tr><th colspan="3">Future</th></tr>
+<tr><th>+</th><td>I will have been walking</td><td>I will have been going</td></tr>
+<tr><th>−</th><td>I won’t have been walking</td><td>I won’t have been going</td></tr>
+<tr><th>?</th><td>Will you have been walking?</td><td>Will you have been going?</td></tr>
+</table></div>
+<div id="verbs"></div>
+<h2>Неправильные глаголы</h2>
+<p>Первые десять ты уже видел. Дальше учи порциями по десять в день.</p>
+<div class="tb"><table><tr><th>1-я</th><th>2-я</th><th>3-я</th><th>Перевод</th></tr>
+<tr><td>go<span>[гоу]</span></td><td>went<span>[уэнт]</span></td><td>gone<span>[гон]</span></td><td>идти, ехать</td></tr>
+<tr><td>see<span>[си]</span></td><td>saw<span>[со]</span></td><td>seen<span>[син]</span></td><td>видеть</td></tr>
+<tr><td>have<span>[хэв]</span></td><td>had<span>[хэд]</span></td><td>had<span>[хэд]</span></td><td>иметь</td></tr>
+<tr><td>do<span>[ду]</span></td><td>did<span>[дид]</span></td><td>done<span>[дан]</span></td><td>делать</td></tr>
+<tr><td>make<span>[мэйк]</span></td><td>made<span>[мэйд]</span></td><td>made<span>[мэйд]</span></td><td>создавать</td></tr>
+<tr><td>take<span>[тэйк]</span></td><td>took<span>[тук]</span></td><td>taken<span>[тэйкн]</span></td><td>брать</td></tr>
+<tr><td>come<span>[кам]</span></td><td>came<span>[кэйм]</span></td><td>come<span>[кам]</span></td><td>приходить</td></tr>
+<tr><td>get<span>[гет]</span></td><td>got<span>[гот]</span></td><td>got<span>[гот]</span></td><td>получать</td></tr>
+<tr><td>eat<span>[ит]</span></td><td>ate<span>[эйт]</span></td><td>eaten<span>[итн]</span></td><td>есть</td></tr>
+<tr><td>write<span>[райт]</span></td><td>wrote<span>[роут]</span></td><td>written<span>[ритн]</span></td><td>писать</td></tr><tr><td>be<span>[би]</span></td><td>was / were<span>[уоз / уёр]</span></td><td>been<span>[бин]</span></td><td>быть</td></tr>
+<tr><td>say<span>[сэй]</span></td><td>said<span>[сэд]</span></td><td>said<span>[сэд]</span></td><td>сказать</td></tr>
+<tr><td>tell<span>[тэл]</span></td><td>told<span>[тоулд]</span></td><td>told<span>[тоулд]</span></td><td>рассказать</td></tr>
+<tr><td>know<span>[ноу]</span></td><td>knew<span>[нью]</span></td><td>known<span>[ноун]</span></td><td>знать</td></tr>
+<tr><td>think<span>[синк]</span></td><td>thought<span>[сот]</span></td><td>thought<span>[сот]</span></td><td>думать</td></tr>
+<tr><td>give<span>[гив]</span></td><td>gave<span>[гэйв]</span></td><td>given<span>[гивн]</span></td><td>давать</td></tr>
+<tr><td>find<span>[файнд]</span></td><td>found<span>[фаунд]</span></td><td>found<span>[фаунд]</span></td><td>находить</td></tr>
+<tr><td>leave<span>[лив]</span></td><td>left<span>[лэфт]</span></td><td>left<span>[лэфт]</span></td><td>уходить</td></tr>
+<tr><td>feel<span>[фил]</span></td><td>felt<span>[фэлт]</span></td><td>felt<span>[фэлт]</span></td><td>чувствовать</td></tr>
+<tr><td>put<span>[пут]</span></td><td>put<span>[пут]</span></td><td>put<span>[пут]</span></td><td>класть</td></tr>
+<tr><td>bring<span>[бринг]</span></td><td>brought<span>[брот]</span></td><td>brought<span>[брот]</span></td><td>приносить</td></tr>
+<tr><td>buy<span>[бай]</span></td><td>bought<span>[бот]</span></td><td>bought<span>[бот]</span></td><td>покупать</td></tr>
+<tr><td>begin<span>[бигин]</span></td><td>began<span>[бигэн]</span></td><td>begun<span>[биган]</span></td><td>начинать</td></tr>
+<tr><td>keep<span>[кип]</span></td><td>kept<span>[кэпт]</span></td><td>kept<span>[кэпт]</span></td><td>хранить</td></tr>
+<tr><td>hold<span>[хоулд]</span></td><td>held<span>[хэлд]</span></td><td>held<span>[хэлд]</span></td><td>держать</td></tr>
+<tr><td>stand<span>[стэнд]</span></td><td>stood<span>[студ]</span></td><td>stood<span>[студ]</span></td><td>стоять</td></tr>
+<tr><td>hear<span>[хир]</span></td><td>heard<span>[хёрд]</span></td><td>heard<span>[хёрд]</span></td><td>слышать</td></tr>
+<tr><td>let<span>[лэт]</span></td><td>let<span>[лэт]</span></td><td>let<span>[лэт]</span></td><td>позволять</td></tr>
+<tr><td>mean<span>[мин]</span></td><td>meant<span>[мэнт]</span></td><td>meant<span>[мэнт]</span></td><td>значить</td></tr>
+<tr><td>meet<span>[мит]</span></td><td>met<span>[мэт]</span></td><td>met<span>[мэт]</span></td><td>встречать</td></tr>
+<tr><td>run<span>[ран]</span></td><td>ran<span>[рэн]</span></td><td>run<span>[ран]</span></td><td>бежать</td></tr>
+<tr><td>pay<span>[пэй]</span></td><td>paid<span>[пэйд]</span></td><td>paid<span>[пэйд]</span></td><td>платить</td></tr>
+<tr><td>sit<span>[сит]</span></td><td>sat<span>[сэт]</span></td><td>sat<span>[сэт]</span></td><td>сидеть</td></tr>
+<tr><td>speak<span>[спик]</span></td><td>spoke<span>[споук]</span></td><td>spoken<span>[споукн]</span></td><td>говорить</td></tr>
+<tr><td>read<span>[рид]</span></td><td>read<span>[рэд]</span></td><td>read<span>[рэд]</span></td><td>читать</td></tr>
+<tr><td>lose<span>[луз]</span></td><td>lost<span>[лост]</span></td><td>lost<span>[лост]</span></td><td>терять</td></tr>
+<tr><td>send<span>[сэнд]</span></td><td>sent<span>[сэнт]</span></td><td>sent<span>[сэнт]</span></td><td>отправлять</td></tr>
+<tr><td>build<span>[билд]</span></td><td>built<span>[билт]</span></td><td>built<span>[билт]</span></td><td>строить</td></tr>
+<tr><td>understand<span>[андэстэ́нд]</span></td><td>understood<span>[андэсту́д]</span></td><td>understood<span>[андэсту́д]</span></td><td>понимать</td></tr>
+<tr><td>break<span>[брэйк]</span></td><td>broke<span>[броук]</span></td><td>broken<span>[броукн]</span></td><td>ломать</td></tr>
+<tr><td>spend<span>[спэнд]</span></td><td>spent<span>[спэнт]</span></td><td>spent<span>[спэнт]</span></td><td>тратить</td></tr>
+<tr><td>drive<span>[драйв]</span></td><td>drove<span>[дроув]</span></td><td>driven<span>[дривн]</span></td><td>водить машину</td></tr>
+<tr><td>sleep<span>[слип]</span></td><td>slept<span>[слэпт]</span></td><td>slept<span>[слэпт]</span></td><td>спать</td></tr>
+<tr><td>drink<span>[дринк]</span></td><td>drank<span>[дрэнк]</span></td><td>drunk<span>[дранк]</span></td><td>пить</td></tr>
+<tr><td>swim<span>[суим]</span></td><td>swam<span>[суэм]</span></td><td>swum<span>[суам]</span></td><td>плавать</td></tr>
+<tr><td>sing<span>[синг]</span></td><td>sang<span>[сэнг]</span></td><td>sung<span>[санг]</span></td><td>петь</td></tr>
+<tr><td>wear<span>[уэр]</span></td><td>wore<span>[уор]</span></td><td>worn<span>[уорн]</span></td><td>носить одежду</td></tr>
+<tr><td>choose<span>[чуз]</span></td><td>chose<span>[чоуз]</span></td><td>chosen<span>[чоузн]</span></td><td>выбирать</td></tr>
+<tr><td>fall<span>[фол]</span></td><td>fell<span>[фэл]</span></td><td>fallen<span>[фолн]</span></td><td>падать</td></tr>
+<tr><td>sell<span>[сэл]</span></td><td>sold<span>[соулд]</span></td><td>sold<span>[соулд]</span></td><td>продавать</td></tr>
+<tr><td>teach<span>[тич]</span></td><td>taught<span>[тот]</span></td><td>taught<span>[тот]</span></td><td>учить кого-то</td></tr>
+<tr><td>learn<span>[лёрн]</span></td><td>learnt<span>[лёрнт]</span></td><td>learnt<span>[лёрнт]</span></td><td>учить самому</td></tr>
+<tr><td>catch<span>[кэч]</span></td><td>caught<span>[кот]</span></td><td>caught<span>[кот]</span></td><td>ловить</td></tr>
+<tr><td>fly<span>[флай]</span></td><td>flew<span>[флу]</span></td><td>flown<span>[флоун]</span></td><td>летать</td></tr>
+<tr><td>forget<span>[фэгэ́т]</span></td><td>forgot<span>[фэго́т]</span></td><td>forgotten<span>[фэго́тн]</span></td><td>забывать</td></tr>
+<tr><td>win<span>[уин]</span></td><td>won<span>[уан]</span></td><td>won<span>[уан]</span></td><td>выигрывать</td></tr>
+<tr><td>cut<span>[кат]</span></td><td>cut<span>[кат]</span></td><td>cut<span>[кат]</span></td><td>резать</td></tr>
+<tr><td>grow<span>[гроу]</span></td><td>grew<span>[гру]</span></td><td>grown<span>[гроун]</span></td><td>расти</td></tr>
+<tr><td>draw<span>[дро]</span></td><td>drew<span>[дру]</span></td><td>drawn<span>[дрон]</span></td><td>рисовать</td></tr>
+<tr><td>wake<span>[уэйк]</span></td><td>woke<span>[уоук]</span></td><td>woken<span>[уоукн]</span></td><td>просыпаться</td></tr>
+</table></div>
+</main>
+<script>
+// время|русская фраза|варианты ответа через ; (a/b = любой из двух)
+const D=`0 Present Simple|Я гуляю с собакой каждое утро.|I walk the/my dog every morning
+0 Present Simple|Она не работает по воскресеньям.|She does not work on Sundays/Sunday
+0 Present Simple|Ты говоришь по-английски?|Do you speak English
+0 Past Simple|Я не гулял с собакой вчера.|I did not walk the/my dog yesterday;Yesterday I did not walk the/my dog
+0 Past Simple|Он позвонил мне вчера вечером.|He called me last night;He called me yesterday evening
+0 Past Simple|Ты видел этот фильм вчера?|Did you see this/that/the movie/film yesterday
+0 Future Simple|Я позвоню тебе завтра.|I will call you tomorrow;Tomorrow I will call you
+0 Future Simple|Сегодня вечером дождя не будет.|It will not rain tonight/this evening
+0 Future Simple|Ты мне поможешь?|Will you help me
+1 Present Continuous|Он сейчас спит.|He is sleeping now/;He is sleeping right now
+1 Present Continuous|Я сейчас не работаю.|I am not working now/;I am not working right now
+1 Present Continuous|Ты сейчас готовишь?|Are you cooking now/;Are you cooking right now
+1 Past Continuous|Я гулял, когда ты позвонил.|I was walking when you called
+1 Past Continuous|Она не спала в десять.|She was not sleeping at ten/10
+1 Past Continuous|Что ты делал в восемь?|What were you doing at eight/8
+1 Future Continuous|Мы будем гулять в парке в восемь.|We will be walking in the park at eight/8;At eight/8 we will be walking in the park
+1 Future Continuous|Я не буду работать в это время завтра.|I will not be working at this time tomorrow;I will not be working this time tomorrow
+1 Future Continuous|Ты будешь ждать меня?|Will you be waiting for me
+2 Present Perfect|Я потерял ключи (и их до сих пор нет).|I have lost my/the keys
+2 Present Perfect|Она ещё не позвонила.|She has not called yet
+2 Present Perfect|Ты когда-нибудь был в Лондоне?|Have you ever been to/in London
+2 Past Perfect|Я поел до того, как ты позвонил.|I had eaten before you called
+2 Past Perfect|Он не закончил работу до того, как я пришёл.|He had not finished the/his work before I came
+2 Past Perfect|Ты погулял с собакой до того, как пошёл дождь?|Had you walked the/your dog before it rained;Had you walked the/your dog before it started to rain;Had you walked the/your dog before it started raining
+2 Future Perfect|Я закончу к восьми.|I will have finished by eight/8
+2 Future Perfect|Она не прочитает эту книгу к пятнице.|She will not have read this/the book by Friday
+2 Future Perfect|Ты сделаешь это к завтрашнему дню?|Will you have done it/this by tomorrow
+3 Present Perfect Continuous|Я жду уже час.|I have been waiting for an/one hour
+3 Present Perfect Continuous|Он не работает здесь долго (и сейчас работает).|He has not been working here long;He has not been working here for long
+3 Present Perfect Continuous|Ты давно учишь английский?|Have you been studying/learning English for a long time;Have you been studying/learning English long
+3 Past Perfect Continuous|Я работал два часа до того, как ты пришёл.|I had been working for two/2 hours before you came
+3 Past Perfect Continuous|Она не спала долго, когда ты позвонил.|She had not been sleeping long when you called;She had not been sleeping for long when you called
+3 Past Perfect Continuous|Ты долго ждал до того, как он пришёл?|Had you been waiting long before he came;Had you been waiting for a long time before he came
+3 Future Perfect Continuous|К июню я буду работать здесь уже год.|By June I will have been working here for a/one year;I will have been working here for a/one year by June
+3 Future Perfect Continuous|К восьми он не будет спать и часа.|By eight/8 he will not have been sleeping for an/one hour;He will not have been sleeping for an/one hour by eight/8
+3 Future Perfect Continuous|Ты будешь ждать уже два часа к полудню?|Will you have been waiting for two/2 hours by noon`.split('\n').map(l=>{const[t,ru,a]=l.split('|');return{g:+t[0],t:t.slice(2),ru,a:a.split(';')}});
+// ещё по семь фраз на время: номер времени|русская фраза|варианты
+`0|Мой брат работает в банке.|My brother works in/at a bank
+0|Мы не смотрим телевизор по утрам.|We do not watch TV in the morning/mornings
+0|Когда ты встаёшь?|When do you get up;What time do you get up
+0|Солнце встаёт на востоке.|The sun rises in the east
+0|Она любит кофе?|Does she like coffee
+0|Я не ем мясо.|I do not eat meat
+0|Магазин открывается в девять.|The shop/store opens at nine/9
+1|Мы купили машину в прошлом году.|We bought a car last year;Last year we bought a car
+1|Я не спал прошлой ночью.|I did not sleep last night
+1|Где ты был вчера?|Where were you yesterday
+1|Она написала мне два дня назад.|She wrote to me two/2 days ago;She wrote me two/2 days ago;She texted me two/2 days ago
+1|Он не пришёл на работу.|He did not come to work
+1|Ты позавтракал?|Did you have breakfast;Did you eat breakfast
+1|Я увидел его в парке.|I saw him in the park
+2|Я помогу тебе.|I will help you
+2|Она не опоздает.|She will not be late
+2|Ты придёшь завтра?|Will you come tomorrow
+2|Я думаю, будет холодно.|I think it will be cold
+2|Мы никому не скажем.|We will not tell anyone/anybody
+2|Он перезвонит позже.|He will call back later
+2|Ты откроешь окно?|Will you open the window
+3|Послушай, идёт дождь.|Listen it is raining
+3|Дети играют во дворе.|The children/kids are playing in the yard
+3|Я смотрю фильм.|I am watching a movie/film
+3|Мы сегодня не работаем (прямо сегодня).|We are not working today
+3|Что ты делаешь?|What are you doing
+3|Она разговаривает по телефону.|She is talking on the phone
+3|Ты меня слушаешь?|Are you listening to me
+4|Я спал, когда ты пришёл.|I was sleeping when you came
+4|Они ужинали в семь.|They were having dinner at seven/7
+4|Шёл дождь, когда я вышел.|It was raining when I went out;It was raining when I left
+4|Ты работал вчера в пять?|Were you working at five/5 yesterday;Were you working yesterday at five/5
+4|Он не слушал меня.|He was not listening to me
+4|Пока я готовил, она читала.|While I was cooking she was reading;She was reading while I was cooking
+4|Куда ты шёл?|Where were you going
+5|Завтра в это время я буду лететь в Лондон.|This time tomorrow I will be flying to London;I will be flying to London this time tomorrow
+5|Она будет спать в полночь.|She will be sleeping at midnight;At midnight she will be sleeping
+5|Они не будут ждать нас.|They will not be waiting for us
+5|Что ты будешь делать в девять?|What will you be doing at nine/9
+5|Я буду работать весь вечер.|I will be working all evening
+5|Ты будешь пользоваться машиной вечером?|Will you be using the car tonight/this evening
+5|Мы будем смотреть матч в восемь.|We will be watching the match/game at eight/8;At eight/8 we will be watching the match/game
+6|Я уже сделал это.|I have already done it/this;I have done it/this already
+6|Он только что ушёл.|He has just left
+6|Я никогда не видел море.|I have never seen the sea
+6|Ты закончил?|Have you finished
+6|Мы ещё не ели.|We have not eaten yet
+6|Она сломала телефон (и он не работает).|She has broken her/the phone
+6|Ты погулял с собакой?|Have you walked the/your dog
+7|Поезд ушёл до того, как мы приехали.|The train had left before we arrived/came
+7|Я никогда не летал до того дня.|I had never flown before that day
+7|Она уже уснула, когда я позвонил.|She had already fallen asleep when I called
+7|Ты видел его до этого?|Had you seen him before
+7|Он не ел, поэтому был голоден.|He had not eaten so he was hungry
+7|Когда я пришёл, они уже ушли.|When I came they had already left;They had already left when I came
+7|Я забыл кошелёк и вернулся.|I had forgotten my wallet so I came back;I had forgotten my wallet so I went back
+8|К пятнице я всё сделаю.|I will have done everything by Friday;By Friday I will have done everything
+8|К тому времени он уйдёт.|He will have left by then;By then he will have left
+8|Мы не закончим к понедельнику.|We will not have finished by Monday
+8|Ты прочитаешь это к вечеру?|Will you have read it/this by the evening;Will you have read it/this by tonight
+8|К лету она выучит английский.|She will have learned/learnt English by summer;By summer she will have learned/learnt English
+8|Я не проснусь к семи.|I will not have woken up by seven/7
+8|К концу года мы купим дом.|We will have bought a house by the end of the year;By the end of the year we will have bought a house
+9|Дождь идёт с утра.|It has been raining since morning;It has been raining since the morning
+9|Я учу английский два года.|I have been studying/learning English for two/2 years
+9|Что ты делал всё это время (до сих пор)?|What have you been doing all this time
+9|Она работает с восьми часов.|She has been working since eight/8;She has been working since eight/8 o'clock
+9|Мы давно тебя ждём.|We have been waiting for you for a long time
+9|Я не сплю с пяти.|I have not been sleeping since five/5
+9|Как долго вы здесь живёте?|How long have you been living here
+10|Он работал там пять лет до переезда.|He had been working there for five/5 years before he moved;He had been working there for five/5 years before moving
+10|Я ждал час, когда автобус наконец пришёл.|I had been waiting for an/one hour when the bus finally came/arrived
+10|Шёл дождь два дня до нашего приезда.|It had been raining for two/2 days before we arrived/came
+10|Как долго ты учил английский до поездки?|How long had you been studying/learning English before the trip
+10|Она устала, потому что бегала.|She was tired because she had been running
+10|Мы не жили там долго, когда он родился.|We had not been living there long when he was born;We had not been living there for long when he was born
+10|Они спорили до того, как я вошёл?|Had they been arguing before I came in
+11|К маю мы будем жить здесь пять лет.|By May we will have been living here for five/5 years;We will have been living here for five/5 years by May
+11|К шести я буду работать уже восемь часов.|By six/6 I will have been working for eight/8 hours;I will have been working for eight/8 hours by six/6
+11|В июне она будет учить английский уже год.|In June she will have been studying/learning English for a/one year
+11|Как долго ты будешь ждать к тому времени?|How long will you have been waiting by then
+11|К полуночи они будут ехать уже десять часов.|By midnight they will have been driving for ten/10 hours
+11|К тому времени я не буду спать и двух часов.|By then I will not have been sleeping for two/2 hours;I will not have been sleeping for two/2 hours by then
+11|Будет ли он играть уже три часа к обеду?|Will he have been playing for three/3 hours by lunch`.split('\n').forEach(l=>{const[k,ru,a]=l.split('|'),b=D[k*3];D.push({g:b.g,t:b.t,ru,a:a.split(';')})});
+function norm(s){return s.toLowerCase().replace(/[’‘`]/g,"'").replace(/won't/g,"will not").replace(/can't/g,"can not").replace(/n't\b/g," not").replace(/'m\b/g," am").replace(/'re\b/g," are").replace(/'ll\b/g," will").replace(/'ve\b/g," have").replace(/'d\b/g," had").replace(/'s (been|lost|not called|not been|called|finished|done)\b/g," has $1").replace(/\b(he|she|it|what)'s\b/g,"$1 is").replace(/[^a-z0-9' ]/g," ").replace(/\s+/g," ").trim()}
+function expand(s){let out=[''];for(const w of s.split(' ')){const o=w.split('/');out=out.flatMap(p=>o.map(x=>p+' '+x))}return out.map(norm)}
+const ok=(q,v)=>q.a.some(a=>expand(a).includes(norm(v)));
+const main0=q=>q.a[0].split(' ').map(w=>w.split('/')[0]).join(' ').trim()+(q.ru.endsWith('?')?'?':'.');
+const $=id=>document.getElementById(id);let cur,right=0,total=0,done=true;
+function next(){const on=[...document.querySelectorAll('.grp:checked')].map(c=>+c.value);
+ const pool=D.filter(q=>on.includes(q.g)&&q!==cur);$('res').textContent='';$('ans').value='';
+ if(!pool.length){$('ru').textContent='Включи хотя бы одну группу.';cur=null;done=true;return}
+ cur=pool[Math.floor(Math.random()*pool.length)];done=false;$('ru').textContent=cur.ru}
+function check(){if(!cur||done||!$('ans').value.trim())return;done=true;total++;const y=ok(cur,$('ans').value);if(y)right++;
+ $('res').textContent=(y?'Верно! ':'Не совпало. Образец: '+main0(cur)+' ')+'Время: '+cur.t+'.';$('score').textContent='Верных: '+right+' из '+total}
+$('chk').onclick=check;$('nxt').onclick=next;$('ans').onkeydown=e=>{if(e.key==='Enter')check()};
+document.querySelectorAll('.grp').forEach(c=>c.onchange=next);next();
+</script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');</script>
+<script>
+(()=>{const $=id=>document.getElementById(id);let q,done,right=0,total=0;const tts=window.speechSynthesis;
+// только голос Zoe; если браузер его не отдаёт, читает обычный английский
+let zoe;function fill(){if(!tts)return;const all=tts.getVoices(),z=all.filter(v=>/zoe/i.test(v.name+v.voiceURI));
+ zoe=z.find(v=>/premium/i.test(v.name+v.voiceURI))||z[0];
+ if(all.length)$('vname').textContent=zoe?'Голос: '+zoe.name:'Zoe здесь недоступна, читает обычный голос.'}
+if(tts){fill();tts.addEventListener&&tts.addEventListener('voiceschanged',fill)}
+function speak(rate){if(!q)return;if(!tts){$('res2').textContent='Этот браузер не умеет читать вслух.';return}
+ tts.cancel();const u=new SpeechSynthesisUtterance(main0(q));u.lang='en-US';u.rate=rate;
+ if(!zoe)fill();if(zoe){u.voice=zoe;u.lang=zoe.lang}tts.speak(u)}
+function next(){const on=[...document.querySelectorAll('.grp:checked')].map(c=>+c.value),pool=D.filter(x=>on.includes(x.g)&&x!==q);
+ q=pool[Math.floor(Math.random()*pool.length)];done=false;$('opts').textContent='';$('res2').textContent=q?'':'Включи хотя бы одну группу.';
+ [...new Set(pool.map(x=>x.t))].forEach(t=>{const b=document.createElement('button');b.textContent=t;b.style.margin='8px 8px 0 0';
+  b.onclick=()=>{if(done)return;done=true;total++;const y=t===q.t;if(y)right++;
+   $('res2').textContent=(y?'Верно! ':'Нет, это '+q.t+'. ')+main0(q)+' '+q.ru;$('score2').textContent='Верных: '+right+' из '+total};
+  $('opts').append(b)})}
+$('say').onclick=()=>speak(1);$('slow').onclick=()=>speak(.6);$('nx2').onclick=()=>{next();speak(1)};
+document.querySelectorAll('.grp').forEach(c=>c.addEventListener('change',next));next()})();
+</script>
+</body>
+</html>
